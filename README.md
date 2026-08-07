@@ -1,28 +1,49 @@
 <h1 align="center">Hi 👋, I'm Gurleen Kaur</h1>
 
-<h3 align="center">Final Year Computer Science Engineering Student | AI & Data Science Enthusiast | Aspiring Software Engineer</h3>
+<h3 align="center">
+Final Year Computer Science Engineering Student | AI & Data Science Enthusiast | Aspiring Software Engineer
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Python+Developer;Data+Science+Explorer;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Python+Developer;Data+Science+Explorer;Open+Source+Learner;Always+Learning+New+Technologies" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gurxleenkaur&label=Profile%20Views&color=8A2BE2&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/gurxleenkaur?style=for-the-badge&color=blue" />
-  <img src="https://img.shields.io/github/stars/gurxleenkaur?affiliations=OWNER&style=for-the-badge&color=yellow" />
+<img src="https://komarev.com/ghpvc/?username=gurxleenkaur&label=Profile%20Views&color=8A2BE2&style=for-the-badge"/>
+<img src="https://img.shields.io/github/followers/gurxleenkaur?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/stars/gurxleenkaur?affiliations=OWNER&style=for-the-badge"/>
 </p>
 
 ---
 
 # 👩🏻‍💻 About Me
 
-- 🎓 Final Year Computer Science Engineering Student
-- 🤖 Passionate about Artificial Intelligence, Machine Learning and Data Science
-- 💻 Interested in Software Development and Backend Engineering
-- 🌱 Currently learning **Data Structures & Algorithms, SQL, FastAPI, System Design and Cloud Computing**
-- 🚀 Love building AI-powered applications and solving real-world problems
-- 📚 Constantly improving my coding and problem-solving skills
-- 💬 Ask me about **Python, Machine Learning, SQL, Data Science and FastAPI**
+🎓 Final Year Computer Science Engineering Student at **DAV Institute of Engineering & Technology, Jalandhar**
+
+💡 Passionate about **Artificial Intelligence, Machine Learning, Data Science, and Software Development.**
+
+🚀 I enjoy building AI-powered applications that solve real-world problems using Machine Learning, Computer Vision, Data Analysis, and Backend Development.
+
+🌱 Currently strengthening my knowledge in:
+- Data Structures & Algorithms
+- SQL
+- FastAPI
+- Backend Development
+- System Design
+- Cloud Computing
+
+💻 I enjoy writing clean, efficient, and maintainable code.
+
+📚 Constantly learning new technologies and improving my problem-solving skills.
+
+💬 Ask me about:
+- Python
+- Machine Learning
+- Data Science
+- SQL
+- FastAPI
+- OpenCV
+- Streamlit
 
 ---
 
@@ -30,79 +51,117 @@
 
 ## ✋ AI Hand Gesture Recognition
 
-- Real-time gesture recognition using MediaPipe & OpenCV
-- Machine Learning based gesture prediction
-- SQLite Database Integration
+✔ Real-time hand gesture recognition using MediaPipe & OpenCV
 
-**Tech:** Python • OpenCV • MediaPipe • Scikit-learn • SQLite
+✔ Machine Learning-based gesture prediction
+
+✔ Custom gesture dataset
+
+✔ SQLite database integration
+
+**Tech Stack**
+
+`Python` `OpenCV` `MediaPipe` `Scikit-Learn` `SQLite`
 
 ---
 
 ## 🎓 Career Advisory Predictor
 
-- ML based Career Recommendation System
-- Interactive Streamlit Dashboard
-- Career Prediction using Decision Tree
-- Advanced Data Visualization
+✔ Machine Learning based career recommendation system
 
-**Tech:** Python • Streamlit • Pandas • Plotly • Scikit-learn
+✔ Streamlit Dashboard
+
+✔ Interactive Visualizations
+
+✔ Career Prediction using Decision Tree
+
+**Tech Stack**
+
+`Python` `Streamlit` `Pandas` `Plotly` `Scikit-Learn`
 
 ---
 
 ## ✈️ Airport Operations Intelligence
 
-- Smart Airport Management Platform
-- Flight Management APIs
-- Weather Monitoring
-- Gate & Baggage Management
+✔ Smart Airport Management Platform
 
-**Tech:** FastAPI • PostgreSQL • SQLAlchemy • React • Python
+✔ Flight Management APIs
+
+✔ Weather Dashboard
+
+✔ Gate & Baggage Management
+
+✔ Backend APIs
+
+**Tech Stack**
+
+`FastAPI` `React` `PostgreSQL` `SQLAlchemy` `Python`
+
+---
+# 📊 Data Analysis & Visualization Projects
+
+✔ Exploratory Data Analysis (EDA)
+
+✔ Interactive Dashboards
+
+✔ Machine Learning Models
+
+✔ Business Insights
+
+✔ Data Cleaning & Visualization
+
+**Tech Stack**
+
+`Pandas` `NumPy` `Matplotlib` `Plotly` `Scikit-Learn`
 
 ---
 
-## 📊 Data Analysis Projects
+# 🛠 Languages & Tools
 
-- Exploratory Data Analysis
-- Interactive Dashboards
-- Business Insights
-- Machine Learning Models
+### 👨‍💻 Programming Languages
 
-**Tech:** Pandas • NumPy • Matplotlib • Plotly
-
----
-
-# 🛠 Languages
-
-<p>
+<p align="center">
 <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,sql" />
 </p>
 
-# ⚙️ Frameworks & Libraries
+### 🤖 AI / Machine Learning
 
-<p>
-<img src="https://skillicons.dev/icons?i=fastapi,react,git,github,vscode,docker" />
+<p align="center">
+<img src="https://skillicons.dev/icons?i=opencv" />
 </p>
 
-# 🗄 Databases
+<p align="center">
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres" />
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly"/>
+
 </p>
 
-# 📊 Data Science
+### 🌐 Web & Backend
 
-<p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=react,fastapi,nodejs" />
+</p>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+### 🗄 Databases
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite" />
+</p>
 
-![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikitlearn)
+### ⚙️ Tools
 
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
-
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly)
-
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
 </p>
 
 ---
@@ -134,33 +193,73 @@
 </p>
 
 ---
-
 # 🌱 Currently Learning
 
-- Data Structures & Algorithms
-- SQL for Placements
-- FastAPI
-- Machine Learning
-- Cloud Computing
-- System Design
+- 📚 Data Structures & Algorithms
+- 🗄 SQL for Placements
+- ⚡ FastAPI & Backend Development
+- 🤖 Machine Learning
+- ☁️ Cloud Computing
+- 🏗️ System Design Fundamentals
+
+---
+
+# 📜 Certifications
+
+- 🏅 Google Cloud – Introduction to Generative AI
+- 🏅 Google Cloud – Introduction to Large Language Models
+- 🏅 IBM – What is Data Science (Coursera)
+- 🏅 IBM – Tools for Data Science (Coursera)
+- 🏅 Data Analysis & Visualization using Python & Machine Learning
+- 🏅 CodeFusion Participation Certificate
+- 🏅 Cyber Security Workshop
+
+---
+
+# 🎯 2026 Goals
+
+- ✅ Strengthen Data Structures & Algorithms
+- ✅ Solve 300+ LeetCode Problems
+- ✅ Build impactful AI & Full-Stack Projects
+- ✅ Contribute to Open Source
+- ✅ Secure a Software Engineering role
+- ✅ Keep learning every day
 
 ---
 
 # 📫 Connect With Me
 
-<p>
+<p align="center">
 
-<a href="https://github.com/gurxleenkaur">
-<img src="https://skillicons.dev/icons?i=github" />
+<a href="https://github.com/gurxleenkaur" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" width="55"/>
 </a>
 
-<a href="linkedin.com/in/Gurleenkaur8">
-<img src="https://skillicons.dev/icons?i=linkedin" />
+<a href="https://www.linkedin.com/in/gurleenkaur8" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" width="55"/>
 </a>
 
-<a href="mailto:gurleenkaur200411@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
+<a href="mailto:Gurleenkaur200411@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" width="55"/>
 </a>
+
+</p>
+
+<p align="center">
+
+<a href="https://github.com/gurxleenkaur">GitHub</a> •
+<a href="https://www.linkedin.com/in/gurleenkaur8">LinkedIn</a> •
+<a href="mailto:Gurleenkaur200411@gmail.com">Email</a>
+
+</p>
+
+---
+
+# 💡 Quote
+
+<p align="center">
+
+> **"Success isn't about knowing everything. It's about never stopping learning."** 🚀
 
 </p>
 
@@ -168,6 +267,18 @@
 
 <p align="center">
 
-### ⭐ *"Keep Learning • Keep Building • Keep Growing."*
+### ⭐ Thanks for visiting my profile! ⭐
+
+*"Keep Learning • Keep Building • Keep Growing."*
 
 </p>
+
+---
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
+
+</p>
+
+
