@@ -1,122 +1,173 @@
-Hello World, I’m Gurleen Kaur 👋
+<h1 align="center">Hi 👋, I'm Gurleen Kaur</h1>
 
-Final Year Computer Science Engineering Student | AI & Data Science Enthusiast | Aspiring Software Engineer
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=7F3FBF&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Python+Developer;Data+Science+Explorer;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Gill-Royals&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/Gill-Royals?style=for-the-badge&color=blue" />
-</p>
-
-⸻
-
-👩🏻‍💻 About Me
-
-💡 I’m a final-year Computer Science Engineering student passionate about Artificial Intelligence, Machine Learning, Data Science, and Software Development.
-
-🚀 I enjoy building practical projects that solve real-world problems using AI, computer vision, data analysis, and full-stack development.
-
-🌱 Currently strengthening my skills in Data Structures & Algorithms, SQL, System Design fundamentals, and backend development for software engineering placements.
-
-💻 I believe clean, readable, and efficient code is just as important as making things work.
-
-📚 When I’m not coding, you’ll probably find me learning new technologies, improving my problem-solving skills, watching tech content, or planning my next project.
-
-💬 Always happy to discuss AI, Machine Learning, Python, Data Science, Open Source, and Software Development.
-
-⸻
-
-🚀 Featured Projects
-
-✋ AI Hand Gesture Recognition System
-
-* Real-time hand gesture recognition using MediaPipe, OpenCV, and Machine Learning
-* Custom gesture dataset and trained prediction model
-* Built with Python and computer vision
-
-Tech Stack: Python • OpenCV • MediaPipe • Scikit-learn • SQLite
-
-⸻
-
-🎓 Career Advisory Predictor
-
-* Machine Learning-based career recommendation system
-* Interactive Streamlit dashboard
-* Data visualization with multiple charts
-* Career prediction using Decision Tree Classifier
-
-Tech Stack: Python • Streamlit • Pandas • Plotly • Scikit-learn
-
-⸻
-
-✈️ Airport Operations Intelligence
-
-* Smart airport management platform
-* Flight, Gate & Baggage Management APIs
-* Weather monitoring and operational dashboard
-* Built using FastAPI with PostgreSQL backend
-
-Tech Stack: FastAPI • PostgreSQL • SQLAlchemy • React • Python
-
-⸻
-
-📊 Data Analysis & Visualization Projects
-
-* Exploratory Data Analysis
-* Interactive dashboards
-* Machine Learning models
-* Business insights using Python
-
-Tech Stack: Pandas • NumPy • Matplotlib • Plotly • Scikit-learn
-
-⸻
-
-🛠 Languages & Tools
-
-Programming Languages
-
-AI / Machine Learning
-
-Web & Backend
-
-Database & Tools
-
-⸻
-
-📊 GitHub Statistics
+<h3 align="center">Final Year Computer Science Engineering Student | AI & Data Science Enthusiast | Aspiring Software Engineer</h3>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Gill-Royals&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;AI+%26+Machine+Learning+Enthusiast;Python+Developer;Data+Science+Explorer;Always+Learning+New+Technologies" />
 </p>
+
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gill-Royals&theme=tokyonight&hide_border=true"/>
+  <img src="https://komarev.com/ghpvc/?username=gurxleenkaur&label=Profile%20Views&color=8A2BE2&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/gurxleenkaur?style=for-the-badge&color=blue" />
+  <img src="https://img.shields.io/github/stars/gurxleenkaur?affiliations=OWNER&style=for-the-badge&color=yellow" />
 </p>
+
+---
+
+# 👩🏻‍💻 About Me
+
+- 🎓 Final Year Computer Science Engineering Student
+- 🤖 Passionate about Artificial Intelligence, Machine Learning and Data Science
+- 💻 Interested in Software Development and Backend Engineering
+- 🌱 Currently learning **Data Structures & Algorithms, SQL, FastAPI, System Design and Cloud Computing**
+- 🚀 Love building AI-powered applications and solving real-world problems
+- 📚 Constantly improving my coding and problem-solving skills
+- 💬 Ask me about **Python, Machine Learning, SQL, Data Science and FastAPI**
+
+---
+
+# 🚀 Featured Projects
+
+## ✋ AI Hand Gesture Recognition
+
+- Real-time gesture recognition using MediaPipe & OpenCV
+- Machine Learning based gesture prediction
+- SQLite Database Integration
+
+**Tech:** Python • OpenCV • MediaPipe • Scikit-learn • SQLite
+
+---
+
+## 🎓 Career Advisory Predictor
+
+- ML based Career Recommendation System
+- Interactive Streamlit Dashboard
+- Career Prediction using Decision Tree
+- Advanced Data Visualization
+
+**Tech:** Python • Streamlit • Pandas • Plotly • Scikit-learn
+
+---
+
+## ✈️ Airport Operations Intelligence
+
+- Smart Airport Management Platform
+- Flight Management APIs
+- Weather Monitoring
+- Gate & Baggage Management
+
+**Tech:** FastAPI • PostgreSQL • SQLAlchemy • React • Python
+
+---
+
+## 📊 Data Analysis Projects
+
+- Exploratory Data Analysis
+- Interactive Dashboards
+- Business Insights
+- Machine Learning Models
+
+**Tech:** Pandas • NumPy • Matplotlib • Plotly
+
+---
+
+# 🛠 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,sql" />
+</p>
+
+# ⚙️ Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,react,git,github,vscode,docker" />
+</p>
+
+# 🗄 Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres" />
+</p>
+
+# 📊 Data Science
+
+<p>
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+
+![Scikit-Learn](https://img.shields.io/badge/ScikitLearn-F7931E?style=for-the-badge&logo=scikitlearn)
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv)
+
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly)
+
+</p>
+
+---
+
+# 📈 GitHub Statistics
+
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gill-Royals&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=gurxleenkaur&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gurxleenkaur&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
-⸻
+<p align="center">
 
-🌟 Currently Learning
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=gurxleenkaur&theme=tokyonight&hide_border=true"/>
 
-* Advanced Data Structures & Algorithms
-* SQL for Placements
-* System Design Fundamentals
-* Backend Development with FastAPI
-* Machine Learning & AI
-* Cloud Computing
+</p>
 
-⸻
+---
 
-📫 Connect With Me
+# 🏆 GitHub Trophies
 
-* 💼 LinkedIn
-* 📧 Email
-* 💻 GitHub
-* 🌐 Portfolio (Coming Soon)
+<p align="center">
 
-⸻
+<img src="https://github-profile-trophy.vercel.app/?username=gurxleenkaur&theme=tokyonight&no-frame=true&margin-w=10"/>
 
-⭐ “Keep Learning. Keep Building. Keep Growing.”
+</p>
+
+---
+
+# 🌱 Currently Learning
+
+- Data Structures & Algorithms
+- SQL for Placements
+- FastAPI
+- Machine Learning
+- Cloud Computing
+- System Design
+
+---
+
+# 📫 Connect With Me
+
+<p>
+
+<a href="https://github.com/gurxleenkaur">
+<img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+### ⭐ *"Keep Learning • Keep Building • Keep Growing."*
+
+</p>
