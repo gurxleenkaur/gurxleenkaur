@@ -154,11 +154,11 @@
 <img src="https://skillicons.dev/icons?i=github" />
 </a>
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
+<a href="linkedin.com/in/Gurleenkaur8">
 <img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:gurleenkaur200411@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
