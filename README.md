@@ -27,10 +27,9 @@ Final Year Computer Science Engineering Student | AI & Data Science Enthusiast |
 🌱 Currently strengthening my knowledge in:
 - Data Structures & Algorithms
 - SQL
-- FastAPI
-- Backend Development
-- System Design
-- Cloud Computing
+- OOPS
+- Computer Networks
+- Database Management Systems
 
 💻 I enjoy writing clean, efficient, and maintainable code.
 
