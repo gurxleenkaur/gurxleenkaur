@@ -182,24 +182,13 @@ Final Year Computer Science Engineering Student | AI & Data Science Enthusiast |
 </p>
 
 ---
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=gurxleenkaur&theme=tokyonight&no-frame=true&margin-w=10"/>
-
-</p>
-
----
 # 🌱 Currently Learning
 
 - 📚 Data Structures & Algorithms
 - 🗄 SQL for Placements
-- ⚡ FastAPI & Backend Development
 - 🤖 Machine Learning
 - ☁️ Cloud Computing
-- 🏗️ System Design Fundamentals
+  
 
 ---
 
@@ -218,7 +207,7 @@ Final Year Computer Science Engineering Student | AI & Data Science Enthusiast |
 # 🎯 2026 Goals
 
 - ✅ Strengthen Data Structures & Algorithms
-- ✅ Solve 300+ LeetCode Problems
+- ✅ Solve 100+ LeetCode Problems
 - ✅ Build impactful AI & Full-Stack Projects
 - ✅ Contribute to Open Source
 - ✅ Secure a Software Engineering role
