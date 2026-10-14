@@ -40,7 +40,6 @@ Final Year Computer Science Engineering Student | AI & Data Science Enthusiast |
 - Machine Learning
 - Data Science
 - SQL
-- FastAPI
 - OpenCV
 - Streamlit
 
