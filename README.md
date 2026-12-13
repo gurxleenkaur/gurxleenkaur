@@ -166,20 +166,7 @@ Final-Year Computer Science Engineering Student | AI & Machine Learning Enthusia
 
 ---
 
-## 🎓 Education
 
-**DAV Institute of Engineering & Technology, Jalandhar**
-
-Bachelor of Technology – Computer Science Engineering
-
-📅 August 2023 – Expected 2027
-
-📊 CGPA: **8.01 / 10.0**
-
-**M.G.N Public School, Jalandhar**
-
-- CBSE Class XII (Non-Medical): 80%
-- CBSE Class X: 94.2%
 
 ---
 
