@@ -1,18 +1,19 @@
+```markdown
 # Hi 👋, I'm Gurleen Kaur
 
-\<h3 align="center">
+<h3 align="center">
 Final-Year Computer Science Engineering Student | AI & Machine Learning Enthusiast | Data Science Explorer
-\</h3>
+</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Poppins&size=23&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Machine+Learning+Enthusiast;Python+Developer;Computer+Vision+Explorer;Building+AI-Powered+Applications;Turning+Ideas+Into+Technology](https://readme-typing-svg.demolab.com?font=Poppins\&size=23\&duration=3000\&pause=1000\&center=true\&vCenter=true\&width=750\&lines=Computer+Science+Engineering+Student;Machine+Learning+Enthusiast;Python+Developer;Computer+Vision+Explorer;Building+AI-Powered+Applications;Turning+Ideas+Into+Technology)" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=23&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Machine+Learning+Enthusiast;Python+Developer;Computer+Vision+Explorer;Building+AI-Powered+Applications;Turning+Ideas+Into+Technology" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=gurxleenkaur&label=Profile%20Views&color=8A2BE2&style=for-the-badge](https://komarev.com/ghpvc/?username=gurxleenkaur\&label=Profile%20Views\&color=8A2BE2\&style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/github/followers/gurxleenkaur?style=for-the-badge&logo=github](https://img.shields.io/github/followers/gurxleenkaur?style=for-the-badge\&logo=github)"/>
-&#x20; \<img src="[https://img.shields.io/github/stars/gurxleenkaur?affiliations=OWNER&style=for-the-badge](https://img.shields.io/github/stars/gurxleenkaur?affiliations=OWNER\&style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gurxleenkaur&label=Profile%20Views&color=8A2BE2&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/gurxleenkaur?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/github/stars/gurxleenkaur?affiliations=OWNER&style=for-the-badge"/>
+</p>
 
 ---
 
@@ -101,44 +102,44 @@ Final-Year Computer Science Engineering Student | AI & Machine Learning Enthusia
 
 ### 👨‍💻 Programming Languages
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,html,css,js](https://skillicons.dev/icons?i=python,cpp,html,css,js)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,css,js"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
 ### 🤖 Machine Learning & Data Science
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=opencv](https://skillicons.dev/icons?i=opencv)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge](https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge)"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MediaPipe-4285F4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+</p>
 
 ### 🌐 Web Development & Backend
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,typescript,flask,fastapi](https://skillicons.dev/icons?i=react,typescript,flask,fastapi)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,typescript,flask,fastapi,nodejs"/>
+</p>
 
 ### 🗄️ Databases
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,sqlite](https://skillicons.dev/icons?i=mysql,postgres,sqlite)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite"/>
+</p>
 
 ### ⚙️ Developer Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,docker)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker"/>
+</p>
 
 ### 📚 Core Computer Science
 
@@ -154,14 +155,14 @@ Final-Year Computer Science Engineering Student | AI & Machine Learning Enthusia
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=gurxleenkaur&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=gurxleenkaur\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=gurxleenkaur&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=gurxleenkaur\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gurxleenkaur&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gurxleenkaur&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=gurxleenkaur&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=gurxleenkaur\&theme=tokyonight\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gurxleenkaur&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
@@ -207,24 +208,40 @@ Bachelor of Technology – Computer Science Engineering
 
 ## 📫 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/gurxleenkaur](https://github.com/gurxleenkaur)">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" width="50"/>   \</a>   \<a href="[https://www.linkedin.com/in/gurleenkaur8](https://www.linkedin.com/in/gurleenkaur8)">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)" width="50"/>   \</a>   \<a href="mailto\:gurleenkaur200411\@gmail.com">     \<img src="[https://skillicons.dev/icons?i=gmail](https://skillicons.dev/icons?i=gmail)" width="50"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/gurxleenkaur">
+    <img src="https://skillicons.dev/icons?i=github" width="50"/>
+  </a>
+  <a href="https://www.linkedin.com/in/gurleenkaur8">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="50"/>
+  </a>
+  <a href="mailto:gurleenkaur200411@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" width="50"/>
+  </a>
+</p>
 
-\<p align="center">   \<a href="[https://github.com/gurxleenkaur](https://github.com/gurxleenkaur)">GitHub\</a> •   \<a href="[https://www.linkedin.com/in/gurleenkaur8](https://www.linkedin.com/in/gurleenkaur8)">LinkedIn\</a> •   \<a href="mailto\:gurleenkaur200411\@gmail.com">Email\</a> •   \<a href="[https://leetcode.com/u/gurxleenkaur/](https://leetcode.com/u/gurxleenkaur/)">LeetCode\</a> \</p>
+<p align="center">
+  <a href="https://github.com/gurxleenkaur">GitHub</a> •
+  <a href="https://www.linkedin.com/in/gurleenkaur8">LinkedIn</a> •
+  <a href="mailto:gurleenkaur200411@gmail.com">Email</a> •
+  <a href="https://leetcode.com/u/gurxleenkaur/">LeetCode</a>
+</p>
 
 ---
 
 ## 💡 My Philosophy
 
-\<p align="center">
-&#x20; \<i>"Great things are built one idea, one experiment, and one line of code at a time."\</i> 🚀
-\</p>
+<p align="center">
+  <i>"Great things are built one idea, one experiment, and one line of code at a time."</i> 🚀
+</p>
 
-\<p align="center">
-&#x20; \<b>⭐ Thanks for visiting my profile! ⭐\</b>
-&#x20; \<br/>
-&#x20; Keep Learning • Keep Building • Keep Growing.
-\</p>
+<p align="center">
+  <b>⭐ Thanks for visiting my profile! ⭐</b>
+  <br/>
+  Keep Learning • Keep Building • Keep Growing.
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=8A2BE2\&height=120\&section=footer)"/>
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
+</p>
+```
