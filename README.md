@@ -1,4 +1,4 @@
-```markdown
+
 # Hi 👋, I'm Gurleen Kaur
 
 <h3 align="center">
@@ -244,4 +244,3 @@ Bachelor of Technology – Computer Science Engineering
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
 </p>
-```
