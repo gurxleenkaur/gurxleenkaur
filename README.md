@@ -211,7 +211,6 @@ Final-Year Computer Science Engineering Student | AI & Machine Learning Enthusia
   <a href="https://github.com/gurxleenkaur">GitHub</a> •
   <a href="https://www.linkedin.com/in/gurleenkaur8">LinkedIn</a> •
   <a href="mailto:gurleenkaur200411@gmail.com">Email</a> •
-  <a href="https://leetcode.com/u/gurxleenkaur/">LeetCode</a>
 </p>
 
 ---
